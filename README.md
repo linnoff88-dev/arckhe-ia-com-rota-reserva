@@ -1,12 +1,12 @@
-[![arckhe-ia-com-rota-reserva — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/)
+[![arckhe-ia-com-rota-reserva — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/guia/index.html)
 
 # IA com Rota Reserva
 
-[![IA com Rota Reserva](guia/assets/hero.jpg)](https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/guia/)
+[![IA com Rota Reserva](guia/assets/hero.jpg)](https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/guia/index.html)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[Abra o guia e teste a rota reserva](https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/guia/)
+[Abra o guia e teste a rota reserva](https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/guia/index.html)
 
 🎬 [Vídeo em português](https://www.youtube.com/watch?v=R_Mf8iMYAQk)
 
