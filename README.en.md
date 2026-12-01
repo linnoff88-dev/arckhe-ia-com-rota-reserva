@@ -1,10 +1,10 @@
 # IA com Rota Reserva
 
-[![IA com Rota Reserva](guia/assets/hero.jpg)](https://linnoff88-dev.github.io/
+[![IA com Rota Reserva](guia/assets/hero.jpg)](https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[Open the guide and test the backup route](https://linnoff88-dev.github.io/
+[Open the guide and test the backup route](https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/
 
 🎬 [Video in Portuguese](https://www.youtube.com/watch?v=R_Mf8iMYAQk)
 
@@ -14,7 +14,7 @@ IA com Rota Reserva is a guide with a demonstration for people who want to try A
 
 **Prompt for your assistant**
 
-> I want to try a backup route for a fictional headphone configurator. The result needs to change the color and rotate the view. Use https://linnoff88-dev.github.io/ as context. Suggest a tool and a test I can verify. Say where the data would be processed and how much it might cost. Wait for my approval before using external services or changing settings.
+> I want to try a backup route for a fictional headphone configurator. The result needs to change the color and rotate the view. Use https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/ as context. Suggest a tool and a test I can verify. Say where the data would be processed and how much it might cost. Wait for my approval before using external services or changing settings.
 
 ## Technical setup
 

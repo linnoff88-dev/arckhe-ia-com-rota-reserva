@@ -1,26 +1,27 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA com Rota Reserva — Continue seu teste quando a IA bater no limite</title>
-<link rel="canonical" href="https://linnoff88-dev.github.io/
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/
 <meta name="description" content="Veja seis caminhos para prototipar com IA e teste a troca de provedor em uma demonstraçêo no navegador.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -51,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,7 +86,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -122,7 +123,7 @@
   <span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a></span>
   <div class="links"><a class="sec" href="#explicado">O ganho</a><a class="sec" href="#como">Ferramentas</a><a class="sec" href="#comecar">Começar</a><a class="sec" href="#prova">Exemplo</a>
     <span class="lang"><a class="on" href="index.html" aria-current="page">PT</a><a href="en/index.html">EN</a><a href="es/index.html">ES</a></span>
-    <button class="tgl" id="themeToggle" type="button" aria-label="Alternar tema" title="Alternar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/ia-com-rota-reserva">GitHub</a></div>
+    <button class="tgl" id="themeToggle" type="button" aria-label="Alternar tema" title="Alternar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-com-rota-reserva">GitHub</a></div>
 </div></nav>
 <header class="hero" id="top"><div class="glow"></div><div class="wrap">
   <div><span class="chip">FreeLLMAPI · Claude · Arena · v0</span>
@@ -131,7 +132,7 @@
   <div class="cta"><a class="btn" href="#prova">Testar a troca</a><a class="btn ghost" href="#como">Conhecer as ferramentas</a></div></div>
   <figure><img src="assets/hero.jpg" width="1400" height="788" alt="Caminhos alternativos entre um notebook e um fone de ouvido"></figure>
 </div></header>
-<section id="resumo" class="resumo"><div class="wrap"><span class="chip">Em resumo</span><p>IA com Rota Reserva é um guia com uma demonstraçêo para quem quer experimentar ferramentas de IA com limites de uso. Ele mostra como o FreeLLMAPI tenta outro provedor, o serviço que recebe seu pedido e fornece o modelo, e onde entram Claude Desktop, Claude Code, Arena e v0. Você pode começar pela demonstraçêo, que roda no navegador e usa respostas fictícias.</p><img src="assets/banner-grade.jpg" alt="Ferramentas, rotas e exemplos de prototipagem com IA" loading="lazy" width="1200" height="675"></div></section>
+<section id="resumo" class="resumo"><div class="wrap"><span class="chip">Em resumo</span><p>IA com Rota Reserva é um guia com uma demonstraçêo para quem quer experimentar ferramentas de IA com limites de uso. Ele mostra como o FreeLLMAPI tenta outro provedor, o serviço que recebe seu pedido e fornece o modelo, e onde entram Claude Desktop, Claude Code, Arena e v0. Você pode começar pela demonstraçêo, que roda no navegador e usa respostas fictícias.</p><img src="assets/../capa/capa.png" alt="Ferramentas, rotas e exemplos de prototipagem com IA" loading="lazy" width="1200" height="675"></div></section>
 <section id="explicado"><div class="wrap"><h2>O que muda quando a IA fica ocupada?</h2><p class="sub">Você decide de antemêo o que merece uma segunda tentativa e como conferir a entrega.</p>
 <div class="grid g2"><article class="card"><h3>Um único caminho</h3><p>O serviço atinge o limite e você precisa esperar ou repetir o pedido manualmente em outra ferramenta.</p></article><article class="card"><h3>Uma rota reserva</h3><p>O roteador tenta outra opçêo que você configurou. Você confere quem respondeu e testa o resultado antes de usá-lo.</p></article></div>
 </div></section>
@@ -159,9 +160,9 @@
 </div></section>
 <section id="comecar"><div class="wrap"><h2>Como começar</h2><p class="sub">Depois da simulaçêo, use o assistente que você já conhece no navegador e cole o pedido abaixo.</p>
 <div class="grid g3"><article class="card"><h3>Use o seu chat habitual</h3><p>Abra o assistente de IA que você já usa no navegador.</p></article><article class="card"><h3>Cole o exemplo de fone</h3><p>O pedido já vem preenchido com um teste pequeno e dados fictícios.</p></article><article class="card"><h3>Decida com o plano na mêo</h3><p>Leia o plano, veja onde a resposta vai ser produzida e só entêo decida se quer seguir.</p></article></div>
-<p id="prompt">Quero experimentar uma rota reserva para um configurador fictício de fones. O resultado precisa mudar a cor e girar a vista. Use como contexto https://linnoff88-dev.github.io/ . Sugira uma ferramenta e um teste que eu consiga conferir. Diga onde os dados seriam processados e quanto poderia custar. Aguarde meu aval antes de usar serviços externos ou alterar configurações.</p>
+<p id="prompt">Quero experimentar uma rota reserva para um configurador fictício de fones. O resultado precisa mudar a cor e girar a vista. Use como contexto https://linnoff88-dev.github.io/arckhe-ia-com-rota-reserva/ . Sugira uma ferramenta e um teste que eu consiga conferir. Diga onde os dados seriam processados e quanto poderia custar. Aguarde meu aval antes de usar serviços externos ou alterar configurações.</p>
 <button type="button" class="btn" id="copy">Copiar pedido</button> <span id="copy-status" role="status"></span>
-<p><a href="https://github.com/linnoff88-dev/ia-com-rota-reserva#instalaçêo-técnica">Ver as configurações no README</a></p>
+<p><a href="https://github.com/linnoff88-dev/arckhe-ia-com-rota-reserva#instalaçêo-técnica">Ver as configurações no README</a></p>
 </div></section>
 <section id="prova"><div class="wrap"><h2>Teste a rota reserva</h2><p class="sub">Na referência, o Playground conseguiu uma resposta em modo automático depois de registrar um limite. Aqui você controla o que acontece com cada rota. Aperte Testar rota para ver as tentativas. As respostas sêo simuladas no navegador.</p>
 <div class="card">
@@ -183,7 +184,7 @@
 <article class="card"><h3>Posso enviar arquivos de clientes?</h3><p>Para aprender, use exemplos fictícios. Antes de enviar dados reais, verifique para onde eles vêo e as condições de cada serviço.</p></article>
 <article class="card"><h3>E se a rota reserva também falhar?</h3><p>Leia o erro, confirme as permissões e aguarde a volta do serviço. Teste o cenário na demonstraçêo para ver a diferença.</p></article>
 </div><p>Qual tarefa você experimentaria primeiro com uma rota reserva?</p></div></section>
-<footer><div class="wrap"><a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/ia-com-rota-reserva">GitHub</a></div></footer>
+<footer><div class="wrap"><a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/arckhe-ia-com-rota-reserva">GitHub</a></div></footer>
 <script>
 const themeButton = document.querySelector('#themeToggle');
 function applyTheme(light) {
