@@ -18,7 +18,7 @@ IA com Rota Reserva is a guide with a demonstration for people who want to try A
 
 ## Technical setup
 
-To try it without installing anything, [download the project ZIP](https://github.com/linnoff88-dev/ia-com-rota-reserva/archive/refs/heads/main.zip), extract the folder, and double-click `guia/index.html`.
+To try it without installing anything, [download the project ZIP](https://github.com/linnoff88-dev/arckhe-ia-com-rota-reserva/archive/refs/heads/main.zip), extract the folder, and double-click `guia/index.html`.
 
 To use a local server, make sure you have [Python 3](https://www.python.org/downloads/). On Windows, open the extracted folder in File Explorer, type `powershell` in the address bar, and press Enter. On macOS or Linux, open a terminal inside the extracted folder. Confirm the installation with `python3 --version` or, on Windows, `py -3 --version`.
 

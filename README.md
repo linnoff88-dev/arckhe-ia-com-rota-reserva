@@ -1,8 +1,8 @@
 # IA com Rota Reserva
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -24,7 +24,7 @@ IA com Rota Reserva êÂ© um guia com uma demonstraêÂ§êÂ£o para que
 
 ## InstalaêÂ§êÂ£o têÂ©cnica
 
-Para testar sem instalar nada, [baixe o ZIP do projeto](https://github.com/linnoff88-dev/ia-com-rota-reserva/archive/refs/heads/main.zip), extraia a pasta e dêÂª dois cliques em `guia/index.html`.
+Para testar sem instalar nada, [baixe o ZIP do projeto](https://github.com/linnoff88-dev/arckhe-ia-com-rota-reserva/archive/refs/heads/main.zip), extraia a pasta e dêÂª dois cliques em `guia/index.html`.
 
 Para usar um servidor local, confirme que tem [Python 3](https://www.python.org/downloads/). No Windows, abra a pasta extraêÂ­da no Explorador de Arquivos, digite `powershell` na barra de endereêÂ§o e pressione Enter. No macOS ou Linux, abra o terminal dentro da pasta extraêÂ­da. Confirme a instalaêÂ§êÂ£o com `python3 --version` ou `py -3 --version` no Windows.
 
@@ -93,6 +93,6 @@ Essas chaves permitem que o FreeLLMAPI fale com cada serviêÂ§o. A chave uni
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
